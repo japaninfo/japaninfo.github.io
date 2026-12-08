@@ -1,0 +1,1 @@
+# japaninfo.github.io
